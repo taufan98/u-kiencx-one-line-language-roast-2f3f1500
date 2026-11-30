@@ -6,7 +6,13 @@ Standard library only; no network, no clock, no randomness.
 
 import os
 
-ENTRY = "Go took thirteen years to add generics, and still vets every type like a bouncer who lost the guest list."
+# The roast is built from its two beats: the setup (thirteen years for
+# generics) and the punchline (the bouncer). Keeping them separate makes
+# the joke's turn visible in the code instead of hiding it in one literal.
+SETUP = "Go took thirteen years to add generics"
+PUNCHLINE = "and still vets every type like a bouncer who lost the guest list."
+
+ENTRY = SETUP + ", " + PUNCHLINE
 
 
 def main() -> None:
